@@ -137,7 +137,7 @@ img {
   background-color: var(--bg-page);
   background-image:
     linear-gradient(180deg, rgba(244, 247, 250, 0.62) 0%, rgba(244, 247, 250, 0.82) 100%),
-    url('../assets/clinic-bg.jpg');
+    url('../assets/clinic-bg.webp');
   background-size: cover;
   background-position: left center;
   background-repeat: no-repeat;
@@ -849,7 +849,7 @@ img {
   height: clamp(40px, 5.2vh, 52px);
 }
 
-.srv-card h3 {
+.srv-card h2 {
   font-size: clamp(0.82rem, 1.12vw, 0.94rem);
   font-weight: 800;
   color: #18232f;
@@ -1505,7 +1505,7 @@ img {
     height: 28px;
   }
 
-  .srv-card h3 {
+  .srv-card h2 {
     font-size: 0.7rem;
     line-height: 1.24;
   }
@@ -1653,3 +1653,10 @@ img {
     animation: none;
   }
 }
+
+
+/* Static service-detail articles inside the modal (crawlable HTML, toggled by JS / language) */
+.srv-detail[hidden] { display: none; }
+.srv-detail-lang { display: none; }
+html[lang="fa"] .srv-detail-lang[lang="fa"],
+html[lang="en"] .srv-detail-lang[lang="en"] { display: block; }

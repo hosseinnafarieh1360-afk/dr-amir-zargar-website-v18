@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
       nav_contact: 'تماس',
       hero_title: 'دکتر امیر زرگر',
       hero_degree: 'دندانپزشک عمومی <span dir="ltr">(D.D.S.)</span>',
-      hero_img_alt: 'تصویر پرتره دکتر امیر زرگر، دندانپزشک عمومی (D.D.S.) و جراح ایمپلنت دندان در بلوار فردوس شرق تهران و دبی (DHA)',
+      hero_img_alt: 'دکتر امیر زرگر دندانپزشک و متخصص ایمپلنت غرب تهران — پرتره دندانپزشک عمومی (D.D.S.) در بلوار فردوس شرق',
       hero_desc_desktop: 'فعال در حوزه درمان‌های ترمیمی، پروتزهای دندانی و ایمپلنت<br>دارای مجوز سازمان بهداشت دبی (DHA)<br>و صلاحیت تخصصی ایمپلنت',
       hero_desc_mobile: 'درمان‌های ترمیمی، پروتزهای دندانی و ایمپلنت<br>دارای مجوز DHA دبی و صلاحیت ایمپلنت',
       action_map: 'مسیریابی',
@@ -235,248 +235,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   };
 
-  const serviceDetails = {
-    s1: {
-      fa: {
-        title: 'ایمپلنت دندان و جراحی سینوس لیفت در غرب تهران',
-        body: `
-          <p><strong>ایمپلنت دندان</strong> ماندگارترین راهکار جایگزینی ریشه و تاج دندان‌های ازدست‌رفته است. دکتر امیر زرگر با گواهینامه دوره ایمپلنت جهاد دانشگاهی (۲۰۰۹) و مجوز رسمی صلاحیت ایمپلنت سازمان بهداشت دبی (DHA Implant Privilege)، درمان ایمپلنت را با بررسی دقیق استخوان و بایت انجام می‌دهند.</p>
-          <h4>چه زمانی به این درمان نیاز دارید؟</h4>
-          <ul>
-            <li>از دست دادن یک یا چند دندان بر اثر پوسیدگی عمیق، شکستگی ریشه یا التهاب لثه</li>
-            <li>لق بودن دندان مصنوعی و نیاز به کاشت ایمپلنت یا اوردنچر متکی بر ایمپلنت</li>
-            <li>تحلیل استخوان فک بالا و نیاز به <strong>جراحی سینوس لیفت باز (Open Sinus Lift)</strong> یا <strong>بازسازی هدایت‌شده استخوان (GBR)</strong></li>
-          </ul>
-          <h4>چرا برای این درمان به دکتر امیر زرگر مراجعه کنیم؟</h4>
-          <p>ترکیب سابقه بالینی از ۲۰۰۶، تجربه در مطب خصوصی تهران و بیمارستان دبی با مجوز DHA و تمرکز بر حفظ بافت‌های اطراف باعث می‌شود طرح درمان دقیق و متناسب با شرایط واقعی فک شما انتخاب شود.</p>
-        `
-      },
-      en: {
-        title: 'Dental Implants & Open Sinus Lift Surgery',
-        body: `
-          <p><strong>Dental implants</strong> offer a predictable, long-term solution for replacing missing teeth. Holding an ACECR Dental Implants Certificate (2009) and registered <strong>DHA Implant Privilege</strong> in Dubai, Dr. Amir Zargar provides comprehensive implant and bone grafting care.</p>
-          <h4>When Do You Need This Treatment?</h4>
-          <ul>
-            <li>Missing one or more teeth due to decay, root fracture, or gum disease</li>
-            <li>Unstable removable dentures requiring implant crowns or implant-supported overdentures</li>
-            <li>Insufficient bone height in the upper jaw requiring <strong>Open Sinus Lift</strong> or <strong>Guided Bone Regeneration (GBR)</strong></li>
-          </ul>
-          <h4>Why See Dr. Amir Zargar?</h4>
-          <p>Clinical practice since 2006, international experience in Tehran and Dubai under DHA standards, and careful bone/prosthetic planning ensure reliable outcomes.</p>
-        `
-      }
-    },
-    s2: {
-      fa: {
-        title: 'جراحی‌های دهان و دندان',
-        body: `
-          <p>مداخلات جراحی دهان و دندان برای رفع مشکلات پیچیده‌تر از ترمیم ساده، خارج کردن دندان‌های نهفته یا آماده کردن فک برای درمان‌های پروتزی و ایمپلنت انجام می‌شوند.</p>
-          <h4>چه زمانی به جراحی دهان نیاز دارید؟</h4>
-          <ul>
-            <li>درد، فشار یا التهاب مکرر در ناحیه دندان عقل نهفته یا نیمه‌نهفته</li>
-            <li>باقی ماندن ریشه دندان یا دندان‌های آسیب‌دیده‌ای که امکان نگهداری آن‌ها وجود ندارد</li>
-            <li>نیاز به اصلاح لبه استخوان یا آماده‌سازی بافت پیش از پروتز و ایمپلنت</li>
-          </ul>
-          <h4>چرا برای این درمان به دکتر امیر زرگر مراجعه کنیم؟</h4>
-          <p>تجربه مدیریتی و بالینی در پلی‌کلینیک، بیمارستان و مطب خصوصی همراه با رعایت دقیق اصول استریلیزاسیون و کنترل درد پس از عمل، آرامش و ایمنی بیشتری برای مراجعه‌کننده ایجاد می‌کند.</p>
-        `
-      },
-      en: {
-        title: 'Oral & Dental Surgery',
-        body: `
-          <p>Oral surgery addresses impacted teeth, non-restorable roots, and anatomical preparation needed for safe prosthetic or implant restoration.</p>
-          <h4>When Do You Need Oral Surgery?</h4>
-          <ul>
-            <li>Recurring pain, swelling, or gum inflammation around impacted wisdom teeth</li>
-            <li>Retained root fragments or broken teeth that cannot be restored</li>
-            <li>Bone reshaping, Open Sinus Lift, or GBR prior to prosthetic/implant work</li>
-          </ul>
-          <h4>Why See Dr. Amir Zargar?</h4>
-          <p>Over two decades of clinical practice since 2006 with strict infection control and clear post-operative care instructions.</p>
-        `
-      }
-    },
-    s3: {
-      fa: {
-        title: 'درمان‌های ترمیمی و زیبایی دندان در بلوار فردوس',
-        body: `
-          <p>درمان‌های ترمیمی و زیبایی دندان برای بازسازی ساختار ازدست‌رفته دندان و بهبود هماهنگی رنگ و فرم لبخند انجام می‌شوند. حدود ۷۰ درصد مراجعان مطب خصوصی دکتر امیر زرگر را موارد ترمیمی پیشرفته و پیچیده تشکیل می‌دادند.</p>
-          <h4>چه زمانی به درمان ترمیمی و زیبایی نیاز دارید؟</h4>
-          <ul>
-            <li>حساسیت دندان به سرما، گرما یا شیرینی و ایجاد پوسیدگی یا تغییر رنگ</li>
-            <li>شکستگی لبه دندان یا فرسوده و تیره شدن ترمیم‌های قدیمی</li>
-            <li>تمایل به اصلاح فرم، بستن فاصله جزئی دندان‌ها یا زیبایی بیشتر لبخند</li>
-          </ul>
-          <h4>چرا برای این درمان به دکتر امیر زرگر مراجعه کنیم؟</h4>
-          <p>رویکرد محافظه‌کارانه در حفظ بافت سالم دندان، دقت در تطابق رنگ و فرم و سابقه طولانی در درمان‌های ترمیمی پیچیده در بلوار فردوس شرق تهران.</p>
-        `
-      },
-      en: {
-        title: 'Restorative & Esthetic Dentistry',
-        body: `
-          <p>Restorative and esthetic dentistry rebuilds damaged tooth structure while improving natural shade, contour, and smile balance.</p>
-          <h4>When Do You Need Restorative or Esthetic Care?</h4>
-          <ul>
-            <li>Sensitivity to cold, heat, or sweets, or visible decay and discoloration</li>
-            <li>Chipped edges or worn, aging fillings that need replacement</li>
-            <li>Desire for more natural tooth proportions and balanced smile aesthetics</li>
-          </ul>
-          <h4>Why See Dr. Amir Zargar?</h4>
-          <p>Extensive hands-on experience—with roughly 70% of private office cases involving advanced restorative treatments—focused on conservative, natural results.</p>
-        `
-      }
-    },
-    s4: {
-      fa: {
-        title: 'پروتزهای ثابت، متحرک و اوردنچر ایمپلنت در غرب تهران',
-        body: `
-          <p>پروتزهای دندانی جایگزین دندان‌های ازدست‌رفته می‌شوند تا قدرت جویدن، تلفظ صحیح و فرم طبیعی صورت حفظ شود.</p>
-          <h4>چه زمانی به پروتز دندانی نیاز دارید؟</h4>
-          <ul>
-            <li>از دست دادن یک یا چند دندان و نیاز به روکش یا بریج ثابت</li>
-            <li>بی‌دندانی نسبی یا کامل و نیاز به پروتز متحرک استاندارد</li>
-            <li>نیاز به افزایش ثبات دست‌دندان از طریق <strong>اوردنچر متکی بر ایمپلنت</strong></li>
-          </ul>
-          <h4>چرا برای این درمان به دکتر امیر زرگر مراجعه کنیم؟</h4>
-          <p>تسلط هم‌زمان بر پروتزهای ثابت، متحرک و متکی بر ایمپلنت کمک می‌کند مناسب‌ترین گزینه از نظر کارایی جویدن و دوام برای شما انتخاب شود.</p>
-        `
-      },
-      en: {
-        title: 'Fixed, Removable & Implant Prosthodontics',
-        body: `
-          <p>Dental prosthetics restore chewing function, clear speech, and facial support when teeth are missing or heavily worn.</p>
-          <h4>When Do You Need Prosthodontic Care?</h4>
-          <ul>
-            <li>Missing teeth requiring crowns or fixed bridges</li>
-            <li>Partial or complete tooth loss needing removable dentures</li>
-            <li>Loose dentures requiring <strong>implant-supported overdentures</strong> for stronger retention</li>
-          </ul>
-          <h4>Why See Dr. Amir Zargar?</h4>
-          <p>Comprehensive experience across fixed, removable, and implant-supported prostheses tailored to each patient’s bite and anatomy.</p>
-        `
-      }
-    },
-    s5: {
-      fa: {
-        title: 'اندودنتیکس و درمان ریشه (عصب‌کشی) در بلوار فردوس',
-        body: `
-          <p><strong>درمان ریشه (عصب‌کشی)</strong> با پاک‌سازی و مهروموم کانال‌های داخل ریشه، درد و عفونت ناشی از درگیری عصب دندان را برطرف می‌کند تا دندان طبیعی حفظ شود.</p>
-          <h4>چه زمانی به درمان ریشه نیاز دارید؟</h4>
-          <ul>
-            <li>درد خودبه‌خودی یا شبانه دندان یا درد ماندگار پس از تماس با سرد و گرم</li>
-            <li>درد هنگام جویدن یا فشار روی دندان</li>
-            <li>تورم لثه یا ایجاد جوش چرکی نزدیک ریشه دندان</li>
-          </ul>
-          <h4>چرا برای این درمان به دکتر امیر زرگر مراجعه کنیم؟</h4>
-          <p>سابقه گسترده در درمان ریشه از ابتدای فعالیت حرفه‌ای در بیمارستان و کلینیک تا مطب خصوصی، همراه با بررسی دقیق وضعیت تاج برای ترمیم اصولی پس از عصب‌کشی.</p>
-        `
-      },
-      en: {
-        title: 'Endodontics (Root Canal Therapy)',
-        body: `
-          <p><strong>Root canal therapy (RCT)</strong> treats inflamed or infected dental pulp so your natural tooth can be preserved comfortably.</p>
-          <h4>When Do You Need Root Canal Treatment?</h4>
-          <ul>
-            <li>Spontaneous or nighttime toothache, or lingering sensitivity to temperature</li>
-            <li>Pain when biting down on the tooth</li>
-            <li>Gum swelling or a localized abscess near the tooth root</li>
-          </ul>
-          <h4>Why See Dr. Amir Zargar?</h4>
-          <p>Long-standing clinical experience in endodontics and post-endodontic restoration to protect the treated tooth long-term.</p>
-        `
-      }
-    },
-    s6: {
-      fa: {
-        title: 'پریودنتولوژی و درمان بیماری‌های لثه',
-        body: `
-          <p>بیماری‌های لثه و بافت‌های نگهدارنده دندان در صورت درمان نشدن می‌توانند باعث تحلیل استخوان و لقی دندان‌ها شوند.</p>
-          <h4>چه زمانی به بررسی و درمان لثه نیاز دارید؟</h4>
-          <ul>
-            <li>خونریزی لثه هنگام مسواک زدن یا کشیدن نخ دندان</li>
-            <li>تورم، قرمزی، حساسیت لثه یا بوی ناخوشایند دهان</li>
-            <li>تحلیل لثه یا احساس لقی خفیف در دندان‌ها</li>
-          </ul>
-          <h4>چرا برای این درمان به دکتر امیر زرگر مراجعه کنیم؟</h4>
-          <p>توجه هم‌زمان به سلامت لثه، کنترل جرم و آموزش مراقبت روزانه، پایه ایمنی برای تمام درمان‌های ترمیمی و ایمپلنت محسوب می‌شود.</p>
-        `
-      },
-      en: {
-        title: 'Periodontics & Gum Health Care',
-        body: `
-          <p>Periodontal care protects the gums and bone supporting your teeth and implants against inflammation and attachment loss.</p>
-          <h4>When Do You Need Gum Care?</h4>
-          <ul>
-            <li>Bleeding gums during brushing or flossing</li>
-            <li>Swollen, tender gums or persistent breath odor</li>
-            <li>Gum recession or early tooth mobility</li>
-          </ul>
-          <h4>Why See Dr. Amir Zargar?</h4>
-          <p>Preventive and periodontal evaluation integrated into every treatment plan for lasting oral stability.</p>
-        `
-      }
-    },
-    s7: {
-      fa: {
-        title: 'تشخیص بیماری‌های دهان و معاینه جامع',
-        body: `
-          <p>معاینه دقیق دهان و تشخیص به‌موقع ضایعات یا پوسیدگی‌ها، از تبدیل شدن مشکلات کوچک به درمان‌های پرهزینه و پیچیده جلوگیری می‌کند.</p>
-          <h4>چه زمانی به معاینه و تشخیص دهان نیاز دارید؟</h4>
-          <ul>
-            <li>چکاپ دوره‌ای سلامت دهان و دندان حتی در صورت نداشتن درد شدید</li>
-            <li>مشاهده زخم، لکه سفید یا قرمز یا برجستگی غیرعادی در مخاط دهان</li>
-            <li>نیاز به طرح درمان شفاف و مرحله‌به‌مرحله پیش از شروع درمان‌ها</li>
-          </ul>
-          <h4>چرا برای این درمان به دکتر امیر زرگر مراجعه کنیم؟</h4>
-          <p>بیش از دو دهه تجربه ارزیابی بالینی بیمارانی با نیازهای متنوع در ایران و دبی به مراجعه‌کننده کمک می‌کند تصویر روشن و قابل اعتمادی از وضعیت دهان خود داشته باشد.</p>
-        `
-      },
-      en: {
-        title: 'Oral Disease Diagnosis & Comprehensive Exam',
-        body: `
-          <p>Thorough oral examination and early diagnosis help catch dental and mucosal issues before they become complex or costly.</p>
-          <h4>When Do You Need a Diagnostic Exam?</h4>
-          <ul>
-            <li>Routine dental checkups even without acute pain</li>
-            <li>Unexplained sores, patches, or tissue changes in the mouth</li>
-            <li>Seeking a clear, prioritized treatment plan before starting care</li>
-          </ul>
-          <h4>Why See Dr. Amir Zargar?</h4>
-          <p>Clinical diagnostic experience since 2006 across hospital, polyclinic, private practice, and Dubai settings.</p>
-        `
-      }
-    },
-    s8: {
-      fa: {
-        title: 'دندانپزشکی کودکان و درمان‌های پیشگیرانه',
-        body: `
-          <p>مراقبت از دندان‌های شیری و دائمی در سنین کودکی، پایه سلامت دندان‌ها در بزرگسالی را می‌سازد و از ترس کودک از دندانپزشکی جلوگیری می‌کند.</p>
-          <h4>چه زمانی به خدمات دندانپزشکی کودکان نیاز دارید؟</h4>
-          <ul>
-            <li>نیاز به <strong>فیشور سیلانت</strong> یا <strong>فلورایدتراپی</strong> برای پیشگیری از پوسیدگی دندان‌های کودک</li>
-            <li>پوسیدگی دندان‌های شیری، حساسیت یا نیاز به آموزش صحیح مسواک زدن</li>
-            <li>معاینه منظم رشد دندان‌ها و نظم فکی در سنین رشد</li>
-          </ul>
-          <h4>چرا برای این درمان به دکتر امیر زرگر مراجعه کنیم؟</h4>
-          <p>تجربه کار با گروه‌های سنی مختلف و تاکید بر پیشگیری و درمان ملایم، فضای مطمئن و قابل اعتمادی برای کودکان و والدین فراهم می‌کند.</p>
-        `
-      },
-      en: {
-        title: 'Pediatric & Preventive Dentistry',
-        body: `
-          <p>Early preventive dental care protects developing teeth and helps children build comfortable, lasting oral hygiene habits.</p>
-          <h4>When Do You Need Pediatric Dental Care?</h4>
-          <ul>
-            <li><strong>Dental sealants</strong> or <strong>fluoride therapy</strong> to prevent cavities</li>
-            <li>Cavities in primary teeth or guidance on proper brushing habits</li>
-            <li>Routine monitoring of tooth eruption and dental development</li>
-          </ul>
-          <h4>Why See Dr. Amir Zargar?</h4>
-          <p>Patient-centered care since 2006 for patients across age groups, emphasizing prevention and gentle treatment.</p>
-        `
-      }
-    }
-  };
 
   const navTriggers = document.querySelectorAll('[data-view]');
   const navLinks = document.querySelectorAll('.nav-link');
@@ -514,6 +272,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
   let currentLang = 'fa';
   let activeServiceKey = 's1';
+
+  // Service descriptions live in the static HTML (#serviceDetailBody > article.srv-detail); JS only toggles which one is visible.
+  const showServiceArticle = (srvKey) => {
+    const articles = serviceDetailBody ? serviceDetailBody.querySelectorAll('.srv-detail') : [];
+    articles.forEach((art) => {
+      const active = art.getAttribute('data-service-detail') === srvKey;
+      art.hidden = !active;
+      if (active && serviceDetailTitle) {
+        serviceDetailTitle.textContent = art.getAttribute(currentLang === 'en' ? 'data-title-en' : 'data-title-fa');
+      }
+    });
+  };
 
   const updateSchemaForLang = (lang, dict) => {
     const schemaEl = document.getElementById('schemaDentist');
@@ -629,11 +399,15 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
 
-    if (serviceDetailModal && !serviceDetailModal.hidden && serviceDetails[activeServiceKey]) {
-      const detail = serviceDetails[activeServiceKey][currentLang];
-      serviceDetailTitle.textContent = detail.title;
-      serviceDetailBody.innerHTML = detail.body;
+    if (serviceDetailModal && !serviceDetailModal.hidden) {
+      showServiceArticle(activeServiceKey);
     }
+
+    const canonicalEl = document.getElementById('canonicalLink');
+    const ogUrlEl = document.getElementById('ogUrl');
+    const pageUrl = currentLang === 'en' ? 'https://dramirzargar.ir/?lang=en' : 'https://dramirzargar.ir/';
+    if (canonicalEl) canonicalEl.setAttribute('href', pageUrl);
+    if (ogUrlEl) ogUrlEl.setAttribute('content', pageUrl);
 
     updateSchemaForLang(currentLang, dict);
 
@@ -712,11 +486,9 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   const openServiceDetail = (srvKey) => {
-    if (!serviceDetails[srvKey] || !serviceDetailModal) return;
+    if (!serviceDetailModal || !document.getElementById(`srv-detail-${srvKey}`)) return;
     activeServiceKey = srvKey;
-    const detail = serviceDetails[srvKey][currentLang];
-    serviceDetailTitle.textContent = detail.title;
-    serviceDetailBody.innerHTML = detail.body;
+    showServiceArticle(srvKey);
     serviceDetailModal.hidden = false;
     serviceDetailModal.style.display = 'flex';
   };
