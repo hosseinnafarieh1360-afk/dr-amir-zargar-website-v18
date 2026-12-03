@@ -2,7 +2,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const translations = {
     fa: {
       meta_title: 'دکتر امیر زرگر | دندانپزشک و متخصص ایمپلنت غرب تهران بلوار فردوس',
-      meta_desc: 'دکتر امیر زرگر دندانپزشک عمومی با فعالیت حرفه‌ای از ۲۰۰۶، متخصص درمان‌های ترمیمی پیشرفته، پروتز و جراحی ایمپلنت دندان در بلوار فردوس شرق تهران و دبی (دارای مجوز DHA).',
+      meta_desc: 'دکتر امیر زرگر | دندانپزشک و ایمپلنت بلوار فردوس شرق تهران و دبی (مجوز DHA)، درمان‌های ترمیمی، پروتز و جراحی ایمپلنت از ۲۰۰۶.',
       meta_keywords: 'دکتر امیر زرگر, دندانپزشک عمومی, دندانپزشک بلوار فردوس شرق, ایمپلنت دندان تهران, سینوس لیفت غرب تهران, مجوز DHA دبی, پروتز دندانی, درمان ترمیمی و زیبایی, عصب کشی',
       nav_home: 'خانه',
       nav_about: 'درباره من',
@@ -119,7 +119,7 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     en: {
       meta_title: 'Dr. Amir Zargar, D.D.S. | Dentist & Implantology in West Tehran (Ferdows Blvd) & Dubai (DHA)',
-      meta_desc: 'Dr. Amir Zargar, D.D.S., General Dentist with clinical practice since 2006, specializing in advanced restorative dentistry, prosthetics, dental implants & sinus lift in Ferdows Blvd Tehran and Dubai (DHA licensed).',
+      meta_desc: 'Dr. Amir Zargar, D.D.S. | Dentist & implants in Ferdows Blvd Tehran & Dubai (DHA licensed), restorative, prosthetics & implant care since 2006.',
       meta_keywords: 'Dr. Amir Zargar DDS, General Dentist Dubai DHA, Dental Implants West Tehran, Ferdows Blvd Dentist, Sinus Lift, GBR, Prosthodontics, Restorative Dentistry',
       nav_home: 'Home',
       nav_about: 'About',
@@ -235,7 +235,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   };
 
-
   const navTriggers = document.querySelectorAll('[data-view]');
   const navLinks = document.querySelectorAll('.nav-link');
   const viewPanels = document.querySelectorAll('.view-panel');
@@ -273,7 +272,6 @@ document.addEventListener('DOMContentLoaded', () => {
   let currentLang = 'fa';
   let activeServiceKey = 's1';
 
-  // Service descriptions live in the static HTML (#serviceDetailBody > article.srv-detail); JS only toggles which one is visible.
   const showServiceArticle = (srvKey) => {
     const articles = serviceDetailBody ? serviceDetailBody.querySelectorAll('.srv-detail') : [];
     articles.forEach((art) => {
@@ -459,7 +457,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Initial URL query (?lang=en) and hash (#about, #services, #contact) sync
   const urlLang = new URLSearchParams(window.location.search).get('lang');
   if (urlLang === 'en' || urlLang === 'fa') {
     applyLanguage(urlLang, false);
