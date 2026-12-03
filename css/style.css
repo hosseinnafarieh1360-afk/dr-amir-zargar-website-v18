@@ -672,18 +672,31 @@ img {
 
 .credentials-row {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 10px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 9px;
   margin-top: 4px;
 }
 
 .cred-badge {
   background-color: var(--bg-tile);
+  border: 1px solid transparent;
   border-radius: var(--radius-sm);
-  padding: 10px;
+  padding: 9px 11px;
   display: flex;
   flex-direction: column;
   gap: 2px;
+  transition: background-color var(--transition), border-color var(--transition), transform var(--transition);
+}
+
+.cred-badge-link {
+  border-color: var(--tile-border);
+  cursor: pointer;
+}
+
+.cred-badge-link:hover {
+  background-color: var(--bg-tile-hover);
+  border-color: var(--accent-cyan);
+  transform: translateY(-1px);
 }
 
 .cred-badge strong {
