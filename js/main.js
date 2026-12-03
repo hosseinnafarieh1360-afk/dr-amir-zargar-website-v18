@@ -44,6 +44,8 @@ document.addEventListener('DOMContentLoaded', () => {
       cred2_sub: 'سازمان بهداشت دبی (Emirates ID)',
       cred3_title: 'گواهینامه ایمپلنت (۲۰۰۹)',
       cred3_sub: 'جهاد دانشگاهی (ACECR)',
+      cred4_title: 'نظام پزشکی: ۱۱۳۹۵۸',
+      cred4_sub: 'استعلام در سازمان نظام پزشکی ↗',
       skills_title: 'توانمندی‌ها و صلاحیت‌های کلیدی',
       skill_1: 'انجام درمان‌های پیشرفته ایمپلنت، جراحی سینوس لیفت باز (Open Sinus Lift) و بازسازی هدایت‌شده استخوان (GBR)',
       skill_2: 'درمان‌های پروتزی ثابت، متحرک و اوردنچرهای متکی بر ایمپلنت',
@@ -161,6 +163,8 @@ document.addEventListener('DOMContentLoaded', () => {
       cred2_sub: 'Dubai Health Authority (Emirates ID)',
       cred3_title: 'Implant Certificate (2009)',
       cred3_sub: 'ACECR, Tehran',
+      cred4_title: 'Medical Council: 113958',
+      cred4_sub: 'Verify on IRIMC Portal ↗',
       skills_title: 'Core Clinical Capabilities',
       skill_1: 'Dental implants, Open Sinus Lift surgery, and Guided Bone Regeneration (GBR)',
       skill_2: 'Fixed prosthodontics, removable dentures, and implant-supported overdentures',
@@ -235,6 +239,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   };
 
+
   const navTriggers = document.querySelectorAll('[data-view]');
   const navLinks = document.querySelectorAll('.nav-link');
   const viewPanels = document.querySelectorAll('.view-panel');
@@ -272,6 +277,7 @@ document.addEventListener('DOMContentLoaded', () => {
   let currentLang = 'fa';
   let activeServiceKey = 's1';
 
+  // Service descriptions live in the static HTML (#serviceDetailBody > article.srv-detail); JS only toggles which one is visible.
   const showServiceArticle = (srvKey) => {
     const articles = serviceDetailBody ? serviceDetailBody.querySelectorAll('.srv-detail') : [];
     articles.forEach((art) => {
@@ -457,6 +463,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  // Initial URL query (?lang=en) and hash (#about, #services, #contact) sync
   const urlLang = new URLSearchParams(window.location.search).get('lang');
   if (urlLang === 'en' || urlLang === 'fa') {
     applyLanguage(urlLang, false);
