@@ -40,7 +40,7 @@
   }
 }
 
-/* Unified Slow Orbiting Light Effect for ALL Interactive Buttons & Cards */
+/* Unified De-synchronized Orbiting Light Effect for Interactive Buttons & Cards */
 .interactive-orbit {
   position: relative;
   isolation: isolate;
@@ -49,16 +49,16 @@
 .interactive-orbit::before {
   content: '';
   position: absolute;
-  inset: -1.5px;
+  inset: 0;
   border-radius: inherit;
-  padding: 1.8px;
+  padding: 1.5px;
   background: conic-gradient(
     from var(--orbit-angle),
     transparent 0deg,
-    transparent 250deg,
-    rgba(56, 189, 248, 0.45) 295deg,
-    rgba(24, 130, 196, 0.95) 330deg,
-    rgba(125, 211, 252, 0.85) 348deg,
+    transparent 268deg,
+    rgba(56, 189, 248, 0.25) 300deg,
+    rgba(24, 130, 196, 0.78) 332deg,
+    rgba(125, 211, 252, 0.6) 348deg,
     transparent 360deg
   );
   -webkit-mask:
@@ -71,13 +71,63 @@
   mask-composite: exclude;
   pointer-events: none;
   z-index: 2;
-  animation: orbitLightSpin 7.5s linear infinite;
+  animation: orbitLightSpin var(--orbit-duration, 11.3s) linear infinite;
+  animation-delay: var(--orbit-delay, 0s);
+  animation-direction: var(--orbit-dir, normal);
+}
+
+.appointment-btn.dark-variant::before,
+.primary-call-btn::before,
+.submit-btn::before,
+.navy-pill-btn::before {
+  background: conic-gradient(
+    from var(--orbit-angle),
+    transparent 0deg,
+    transparent 272deg,
+    rgba(56, 189, 248, 0.28) 304deg,
+    rgba(125, 211, 252, 0.86) 334deg,
+    rgba(186, 230, 253, 0.72) 350deg,
+    transparent 360deg
+  );
 }
 
 .interactive-orbit:hover::before,
 .interactive-orbit:focus-visible::before {
-  animation-duration: 3.5s;
+  filter: brightness(1.18);
 }
+
+/* Individual phase & speed staggering so buttons never move in lockstep */
+#langToggleBtn { --orbit-duration: 13.7s; --orbit-delay: -5.4s; --orbit-dir: reverse; }
+.action-tile:nth-child(1) { --orbit-duration: 9.8s;  --orbit-delay: -1.2s; --orbit-dir: normal; }
+.action-tile:nth-child(2) { --orbit-duration: 12.3s; --orbit-delay: -7.9s; --orbit-dir: reverse; }
+.action-tile:nth-child(3) { --orbit-duration: 10.7s; --orbit-delay: -4.1s; --orbit-dir: normal; }
+.action-tile:nth-child(4) { --orbit-duration: 14.1s; --orbit-delay: -10.6s; --orbit-dir: reverse; }
+#openBookingBtn           { --orbit-duration: 11.4s; --orbit-delay: -3.7s; --orbit-dir: normal; }
+#aboutBookingBtn          { --orbit-duration: 12.9s; --orbit-delay: -8.3s; --orbit-dir: reverse; }
+#contactOpenBookingBtn    { --orbit-duration: 11.9s; --orbit-delay: -6.1s; --orbit-dir: normal; }
+#serviceBookNowBtn        { --orbit-duration: 10.3s; --orbit-delay: -2.8s; --orbit-dir: reverse; }
+#view-about .back-home-btn    { --orbit-duration: 13.1s; --orbit-delay: -2.1s; --orbit-dir: normal; }
+#view-services .back-home-btn { --orbit-duration: 14.3s; --orbit-delay: -9.4s; --orbit-dir: reverse; }
+#view-contact .back-home-btn  { --orbit-duration: 12.7s; --orbit-delay: -4.9s; --orbit-dir: normal; }
+.cred-badge-link          { --orbit-duration: 14.9s; --orbit-delay: -6.7s; --orbit-dir: normal; }
+.srv-card:nth-child(1) { --orbit-duration: 10.9s; --orbit-delay: -1.5s; --orbit-dir: normal; }
+.srv-card:nth-child(2) { --orbit-duration: 13.3s; --orbit-delay: -8.6s; --orbit-dir: reverse; }
+.srv-card:nth-child(3) { --orbit-duration: 11.7s; --orbit-delay: -4.2s; --orbit-dir: normal; }
+.srv-card:nth-child(4) { --orbit-duration: 14.7s; --orbit-delay: -11.3s; --orbit-dir: reverse; }
+.srv-card:nth-child(5) { --orbit-duration: 12.1s; --orbit-delay: -6.8s; --orbit-dir: reverse; }
+.srv-card:nth-child(6) { --orbit-duration: 9.7s;  --orbit-delay: -2.9s; --orbit-dir: normal; }
+.srv-card:nth-child(7) { --orbit-duration: 13.9s; --orbit-delay: -9.7s; --orbit-dir: reverse; }
+.srv-card:nth-child(8) { --orbit-duration: 11.1s; --orbit-delay: -5.3s; --orbit-dir: normal; }
+.c-tile:nth-child(1) { --orbit-duration: 10.6s; --orbit-delay: -2.4s; --orbit-dir: normal; }
+.c-tile:nth-child(2) { --orbit-duration: 13.4s; --orbit-delay: -7.1s; --orbit-dir: reverse; }
+.c-tile:nth-child(3) { --orbit-duration: 11.8s; --orbit-delay: -9.5s; --orbit-dir: normal; }
+.navy-pill-btn:nth-child(1) { --orbit-duration: 12.5s; --orbit-delay: -1.9s; --orbit-dir: reverse; }
+.navy-pill-btn:nth-child(2) { --orbit-duration: 10.2s; --orbit-delay: -6.3s; --orbit-dir: normal; }
+.navy-pill-btn:nth-child(3) { --orbit-duration: 14.2s; --orbit-delay: -10.8s; --orbit-dir: reverse; }
+.map-choice-btn:nth-child(1) { --orbit-duration: 10.4s; --orbit-delay: -1.6s; --orbit-dir: normal; }
+.map-choice-btn:nth-child(2) { --orbit-duration: 12.8s; --orbit-delay: -7.4s; --orbit-dir: reverse; }
+.map-choice-btn:nth-child(3) { --orbit-duration: 11.2s; --orbit-delay: -4.7s; --orbit-dir: normal; }
+.submit-btn { --orbit-duration: 11.6s; --orbit-delay: -5.8s; --orbit-dir: normal; }
 
 *,
 *::before,
@@ -190,6 +240,12 @@ img {
   height: 3px;
   border-radius: 99px;
   background-color: var(--accent-cyan);
+  opacity: 0.35;
+  transition: opacity var(--transition);
+}
+
+.nav-link.active::after {
+  opacity: 1;
 }
 
 .brand-and-lang {
@@ -271,14 +327,16 @@ img {
   min-height: 0;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  overflow-y: auto;
+  overflow-x: hidden;
   padding-bottom: clamp(6px, 1vh, 12px);
 }
 
 .view-panel {
   display: none;
   width: 100%;
-  height: 100%;
+  flex: 1 0 auto;
+  min-height: 100%;
   flex-direction: column;
   justify-content: center;
 }
@@ -287,10 +345,21 @@ img {
   display: flex;
 }
 
+.nowrap-num {
+  white-space: nowrap;
+  direction: ltr;
+  display: inline-block;
+}
+
+.nowrap-text,
+.nowrap-email {
+  white-space: nowrap;
+}
+
 /* ---------------- Hero Section (Desktop Grid) ---------------- */
 .hero-grid {
-  height: 100%;
-  max-height: 760px;
+  min-height: min(100%, 760px);
+  height: auto;
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
   grid-template-rows: auto auto auto auto auto;
@@ -552,12 +621,13 @@ img {
 
 /* ---------------- Sub-Pages Common ---------------- */
 .sub-page-inner {
-  height: 100%;
-  max-height: 740px;
+  min-height: min(100%, 740px);
+  height: auto;
   display: flex;
   flex-direction: column;
   justify-content: center;
   gap: clamp(12px, 1.8vh, 20px);
+  padding-block: 4px;
 }
 
 .sub-header {
@@ -905,9 +975,10 @@ img {
   font-size: 0.9rem;
   color: var(--text-secondary);
   line-height: 1.75;
-  max-height: 58vh;
+  max-height: 56vh;
   overflow-y: auto;
-  padding-inline-end: 4px;
+  padding-inline-end: 10px;
+  padding-bottom: 6px;
 }
 
 .service-detail-body h4 {
@@ -941,7 +1012,9 @@ img {
 }
 
 .service-detail-footer {
-  margin-top: 16px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(220, 227, 235, 0.75);
 }
 
 /* ---------------- Contact View ---------------- */
@@ -970,15 +1043,16 @@ img {
 
 .contact-tiles-3 {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
 }
 
 .c-tile {
+  min-width: 0;
   background-color: var(--bg-tile);
   border: 1px solid var(--tile-border);
   border-radius: var(--radius-sm);
-  padding: 11px 12px;
+  padding: 11px 10px;
   display: flex;
   flex-direction: column;
   gap: 3px;
@@ -997,9 +1071,10 @@ img {
 }
 
 .c-tile strong {
-  font-size: 0.88rem;
+  font-size: clamp(0.76rem, 1.05vw, 0.87rem);
   color: var(--navy-dark);
   font-weight: 700;
+  overflow-wrap: anywhere;
 }
 
 .contact-navy-box {
@@ -1402,14 +1477,14 @@ img {
   }
 
   .clinic-banner {
-    padding: 9px 10px;
-    gap: 7px;
+    padding: 8px 9px;
+    gap: 6px;
     border-radius: 13px;
   }
 
   .appointment-btn {
-    padding: 9px 12px;
-    font-size: 0.82rem;
+    padding: 8px 10px;
+    font-size: 0.8rem;
     border-radius: 9px;
     gap: 5px;
   }
@@ -1420,8 +1495,8 @@ img {
   }
 
   .banner-text {
-    font-size: 0.66rem;
-    line-height: 1.35;
+    font-size: 0.64rem;
+    line-height: 1.38;
   }
 
   .banner-divider {
@@ -1449,9 +1524,12 @@ img {
   }
 
   .sub-page-inner {
+    min-height: 100%;
+    max-height: none;
     gap: 8px;
     justify-content: flex-start;
     padding-top: 2px;
+    padding-bottom: 10px;
   }
 
   .sub-header {
@@ -1473,7 +1551,7 @@ img {
   }
 
   .services-stage {
-    height: 100%;
+    min-height: 100%;
     max-height: none;
     justify-content: space-between;
     gap: 6px;
@@ -1483,14 +1561,19 @@ img {
     flex-direction: row;
     align-items: center;
     flex-shrink: 0;
+    gap: 8px;
+  }
+
+  .services-title-row {
+    gap: 8px;
   }
 
   .services-main-heading {
-    font-size: 1.28rem;
+    font-size: 1.24rem;
   }
 
   .title-side-line {
-    width: 32px;
+    width: 20px;
     height: 2.5px;
   }
 
@@ -1502,7 +1585,7 @@ img {
     flex: 1;
     min-height: 0;
     grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: repeat(4, 1fr);
+    grid-auto-rows: minmax(108px, 1fr);
     gap: 7px;
   }
 

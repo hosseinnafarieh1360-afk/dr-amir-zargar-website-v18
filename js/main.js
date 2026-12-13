@@ -1,18 +1,22 @@
 document.addEventListener('DOMContentLoaded', () => {
   const translations = {
     fa: {
-      meta_title: 'دکتر امیر زرگر | دندانپزشک و متخصص ایمپلنت غرب تهران بلوار فردوس',
-      meta_desc: 'دکتر امیر زرگر | دندانپزشک و ایمپلنت بلوار فردوس شرق تهران و دبی (مجوز DHA)، درمان‌های ترمیمی، پروتز و جراحی ایمپلنت از ۲۰۰۶.',
-      meta_keywords: 'دکتر امیر زرگر, دندانپزشک عمومی, دندانپزشک بلوار فردوس شرق, ایمپلنت دندان تهران, سینوس لیفت غرب تهران, مجوز DHA دبی, پروتز دندانی, درمان ترمیمی و زیبایی, عصب کشی',
+      meta_title: 'دکتر امیر زرگر | دندانپزشک عمومی (D.D.S.)، ایمپلنت و پروتز غرب تهران بلوار فردوس',
+      meta_desc: 'دکتر امیر زرگر | دندانپزشک عمومی (D.D.S.) فعال در درمان‌های ترمیمی، پروتزهای دندانی و ایمپلنت در بلوار فردوس شرق غرب تهران و دبی (دارای مجوز DHA و صلاحیت تخصصی ایمپلنت) از ۲۰۰۶.',
+      meta_keywords: 'دکتر امیر زرگر, دندانپزشک عمومی, دندانپزشک بلوار فردوس شرق, ایمپلنت دندان غرب تهران, سینوس لیفت غرب تهران, مجوز DHA دبی, صلاحیت تخصصی ایمپلنت, پروتز دندانی, درمان ترمیمی و زیبایی, عصب کشی',
+      logo_alt: 'لوگوی مطب دندانپزشکی دکتر امیر زرگر (D.D.S.) — درمان‌های ترمیمی، پروتز و ایمپلنت در بلوار فردوس شرق غرب تهران',
+      nav_aria: 'منوی اصلی',
+      lang_toggle_aria: 'تغییر زبان به انگلیسی',
+      cred4_aria: 'استعلام شماره نظام پزشکی ۱۱۳۹۵۸ در سازمان نظام پزشکی',
       nav_home: 'خانه',
       nav_about: 'درباره من',
       nav_services: 'خدمات',
       nav_contact: 'تماس',
       hero_title: 'دکتر امیر زرگر',
       hero_degree: 'دندانپزشک عمومی <span dir="ltr">(D.D.S.)</span>',
-      hero_img_alt: 'دکتر امیر زرگر دندانپزشک و متخصص ایمپلنت غرب تهران — پرتره دندانپزشک عمومی (D.D.S.) در بلوار فردوس شرق',
-      hero_desc_desktop: 'فعال در حوزه درمان‌های ترمیمی، پروتزهای دندانی و ایمپلنت<br>دارای مجوز سازمان بهداشت دبی (DHA)<br>و صلاحیت تخصصی ایمپلنت',
-      hero_desc_mobile: 'درمان‌های ترمیمی، پروتزهای دندانی و ایمپلنت<br>دارای مجوز DHA دبی و صلاحیت ایمپلنت',
+      hero_img_alt: 'دکتر امیر زرگر — پرتره دندانپزشک عمومی (D.D.S.) در بلوار فردوس شرق غرب تهران، فعال در درمان‌های ترمیمی، پروتز و ایمپلنت',
+      hero_desc_desktop: 'فعال در حوزه درمان‌های ترمیمی، پروتزهای دندانی و ایمپلنت<br>دارای مجوز سازمان بهداشت دبی <bdi dir="ltr">(DHA)</bdi><br>و صلاحیت تخصصی ایمپلنت',
+      hero_desc_mobile: 'درمان‌های ترمیمی، پروتزهای دندانی و ایمپلنت<br>دارای مجوز <bdi dir="ltr">DHA</bdi> دبی و صلاحیت تخصصی ایمپلنت',
       action_map: 'مسیریابی',
       action_instagram: 'اینستاگرام',
       action_whatsapp: 'واتساپ',
@@ -25,49 +29,51 @@ document.addEventListener('DOMContentLoaded', () => {
       feat3_sub: 'فعالیت حرفه‌ای از ۲۰۰۶',
       book_btn: 'دریافت نوبت',
       hours_label: 'ساعات پذیرش',
-      hours_morning: 'صبح روزهای زوج: ۱۰ الی ۱۳',
-      hours_evening: 'عصر شنبه تا چهارشنبه: ۱۶ الی ۲۰',
+      hours_morning: 'صبح روزهای زوج: <span class="nowrap-num">۱۰ الی ۱۳</span>',
+      hours_evening: 'عصر شنبه تا چهارشنبه: <span class="nowrap-num">۱۶ الی ۲۰</span>',
+      opt_morning: 'صبح روزهای زوج: ۱۰ الی ۱۳',
+      opt_evening: 'عصر شنبه تا چهارشنبه: ۱۶ الی ۲۰',
       addr_heading: 'آدرس',
       addr_city: 'تهران، بلوار فردوس شرق',
-      addr_street: 'روبه‌روی باشگاه مخابرات، پلاک ۱۵۳',
-      addr_unit: 'طبقه اول، واحد ۳',
-      about_heading: 'درباره دکتر امیر زرگر (D.D.S.)',
+      addr_street: 'روبه‌روی باشگاه مخابرات، <span class="nowrap-text">پلاک ۱۵۳</span>',
+      addr_unit: 'طبقه اول، <span class="nowrap-text">واحد ۳</span>',
+      about_heading: 'درباره دکتر امیر زرگر <bdi dir="ltr">(D.D.S.)</bdi>',
       about_tab_bio: 'معرفی و مجوزها',
       about_tab_career: 'سوابق شغلی و مدیریتی',
       back_home: 'بازگشت به خانه',
       bio_title: 'معرفی و سوابق تحصیلی',
-      bio_p1: 'دکتر امیر زرگر، دندانپزشک عمومی با فعالیت حرفه‌ای از سال ۲۰۰۶ در حوزه دندانپزشکی، مدیریت مراکز درمانی و ارائه خدمات تخصصی و عمومی دندانپزشکی در ایران و امارات متحده عربی (دبی) هستند.',
-      bio_p2: 'ایشان فارغ‌التحصیل رشته دکترای جراحی دندان (Doctor of Dental Surgery – DDS) از دانشگاه آزاد اسلامی تهران (۲۰۰۰ تا ۲۰۰۶) بوده و دارای گواهینامه تخصصی دوره ایمپلنت دندان از مرکز جهاد دانشگاهی (ACECR – ۲۰۰۹) و امتیاز انجام درمان‌های پیشرفته ایمپلنت (DHA Implant Privilege) در دبی هستند.',
-      cred1_title: 'دکترای DDS (۲۰۰۶)',
+      bio_p1: 'دکتر امیر زرگر، دندانپزشک عمومی با فعالیت حرفه‌ای از سال ۲۰۰۶ در حوزه دندانپزشکی، مدیریت مراکز درمانی و ارائه خدمات عمومی و ایمپلنت دندانپزشکی در ایران و امارات متحده عربی (دبی) هستند.',
+      bio_p2: 'ایشان فارغ‌التحصیل رشته دکترای جراحی دندان <bdi dir="ltr">(Doctor of Dental Surgery – DDS)</bdi> از دانشگاه آزاد اسلامی تهران (۲۰۰۰ تا ۲۰۰۶) بوده و دارای گواهینامه تخصصی دوره ایمپلنت دندان از مرکز جهاد دانشگاهی <bdi dir="ltr">(ACECR – ۲۰۰۹)</bdi> و امتیاز انجام درمان‌های پیشرفته ایمپلنت <bdi dir="ltr">(DHA Implant Privilege)</bdi> در دبی هستند.',
+      cred1_title: 'دکترای <bdi dir="ltr">DDS</bdi> (۲۰۰۶)',
       cred1_sub: 'دانشگاه آزاد اسلامی تهران',
-      cred2_title: 'مجوز DHA و ایمپلنت',
-      cred2_sub: 'سازمان بهداشت دبی (Emirates ID)',
+      cred2_title: 'مجوز <bdi dir="ltr">DHA</bdi> و ایمپلنت',
+      cred2_sub: 'سازمان بهداشت دبی <bdi dir="ltr">(Emirates ID)</bdi>',
       cred3_title: 'گواهینامه ایمپلنت (۲۰۰۹)',
-      cred3_sub: 'جهاد دانشگاهی (ACECR)',
+      cred3_sub: 'جهاد دانشگاهی <bdi dir="ltr">(ACECR)</bdi>',
       cred4_title: 'نظام پزشکی: ۱۱۳۹۵۸',
       cred4_sub: 'استعلام در سازمان نظام پزشکی ↗',
       skills_title: 'توانمندی‌ها و صلاحیت‌های کلیدی',
-      skill_1: 'انجام درمان‌های پیشرفته ایمپلنت، جراحی سینوس لیفت باز (Open Sinus Lift) و بازسازی هدایت‌شده استخوان (GBR)',
+      skill_1: 'انجام درمان‌های پیشرفته ایمپلنت، جراحی سینوس لیفت باز <bdi dir="ltr">(Open Sinus Lift)</bdi> و بازسازی هدایت‌شده استخوان <bdi dir="ltr">(GBR)</bdi>',
       skill_2: 'درمان‌های پروتزی ثابت، متحرک و اوردنچرهای متکی بر ایمپلنت',
       skill_3: 'انجام درمان‌های ترمیمی پیشرفته و پیچیده (بیش از ۷۰٪ مراجعان مطب خصوصی)',
-      skill_4: 'مسلط به زبان‌های فارسی (زبان مادری) و انگلیسی (Fluent)',
+      skill_4: 'مسلط به زبان‌های فارسی (زبان مادری) و انگلیسی <bdi dir="ltr">(Fluent)</bdi>',
       book_consult_btn: 'دریافت نوبت مشاوره و درمان',
       c1_date: 'ژوئن ۲۰۲۳ تا دسامبر ۲۰۲۳',
       c1_loc: 'دبی، امارات متحده عربی',
-      c1_role: 'دندانپزشک عمومی — بیمارستان ایرانیان (Iranian Hospital L.L.C)',
+      c1_role: 'دندانپزشک عمومی — بیمارستان ایرانیان <bdi dir="ltr">(Iranian Hospital L.L.C)</bdi>',
       c1_desc: 'ارائه طیف گسترده‌ای از خدمات عمومی دندانپزشکی، ارزیابی سلامت دهان و دندان، مشاوره بهداشتی و کنترل درد پس از درمان برای بیماران بین‌المللی.',
       c2_date: 'سپتامبر ۲۰۱۳ تا آگوست ۲۰۲۳',
       c2_loc: 'تهران، ایران',
-      c2_role: 'دندانپزشک عمومی — مطب خصوصی (Private Dental Office)',
-      c2_desc: 'پذیرش روزانه حدود ۲۰ بیمار (۷۰٪ نیازمند درمان‌های ترمیمی پیشرفته و پیچیده)، انجام ایمپلنت، سینوس لیفت باز، GBR، اوردنچر و پروتزهای ثابت و متحرک.',
+      c2_role: 'دندانپزشک عمومی — مطب خصوصی <bdi dir="ltr">(Private Dental Office)</bdi>',
+      c2_desc: 'پذیرش روزانه حدود ۲۰ بیمار (۷۰٪ نیازمند درمان‌های ترمیمی پیشرفته و پیچیده)، انجام ایمپلنت، سینوس لیفت باز، <bdi dir="ltr">GBR</bdi>، اوردنچر و پروتزهای ثابت و متحرک.',
       c3_date: 'سپتامبر ۲۰۰۸ تا سپتامبر ۲۰۱۳',
       c3_loc: 'تهران، ایران',
-      c3_role: 'مدیر و دندانپزشک — پلی‌کلینیک پارتیان (Partian Polyclinic)',
+      c3_role: 'مدیر و دندانپزشک — پلی‌کلینیک پارتیان <bdi dir="ltr">(Partian Polyclinic)</bdi>',
       c3_desc: 'مدیریت فعالیت‌های روزانه کلینیک، نظارت بر عملکرد و کیفیت درمان سایر دندانپزشکان، مدیریت جریان پذیرش بیش از ۱۰۰ بیمار و ارائه خدمات جراحی و عمومی.',
       c4_date: 'ژوئیه ۲۰۰۶ تا سپتامبر ۲۰۰۸',
       c4_loc: 'سمنان، ایران',
-      c4_role: 'دندانپزشک عمومی — بیمارستان سمنان (Semnan Hospital)',
-      c4_desc: 'معاینه و درمان بیش از ۲۰۰۰ بیمار در حوزه‌های درمان ریشه (RCT)، پروتزهای دندانی، جرم‌گیری حرفه‌ای، سیلانت و فلورایدتراپی.',
+      c4_role: 'دندانپزشک عمومی — بیمارستان سمنان <bdi dir="ltr">(Semnan Hospital)</bdi>',
+      c4_desc: 'معاینه و درمان بیش از ۲۰۰۰ بیمار در حوزه‌های درمان ریشه <bdi dir="ltr">(RCT)</bdi>، پروتزهای دندانی، جرم‌گیری حرفه‌ای، سیلانت و فلورایدتراپی.',
       srv_heading: 'خدمات',
       srv_sub: 'برای مشاهده راهنمای کامل درمان و تشخیص، روی هر خدمت کلیک کنید',
       srv_read_more: 'مشاهده توضیحات کامل',
@@ -95,9 +101,9 @@ document.addEventListener('DOMContentLoaded', () => {
       wa_mobile_label: 'واتساپ و شماره موبایل',
       email_label: 'ایمیل مستقیم',
       c_addr_label: 'نشانی مطب تهران:',
-      c_addr_val: 'تهران، بلوار فردوس شرق، روبه‌روی باشگاه مخابرات، پلاک ۱۵۳، طبقه اول، واحد ۳',
+      c_addr_val: 'تهران، بلوار فردوس شرق، روبه‌روی باشگاه مخابرات، <span class="nowrap-text">پلاک ۱۵۳</span>، طبقه اول، <span class="nowrap-text">واحد ۳</span>',
       c_hours_label: 'ساعات پذیرش:',
-      c_hours_val: 'صبح روزهای زوج: ۱۰ الی ۱۳ | عصر شنبه تا چهارشنبه: ۱۶ الی ۲۰',
+      c_hours_val: 'صبح روزهای زوج: <span class="nowrap-num">۱۰ الی ۱۳</span> | عصر شنبه تا چهارشنبه: <span class="nowrap-num">۱۶ الی ۲۰</span>',
       map_google: 'گوگل مپ',
       map_neshan: 'نشان',
       map_balad: 'بلد',
@@ -120,16 +126,20 @@ document.addEventListener('DOMContentLoaded', () => {
       footer_rights: 'تمامی حقوق این وب‌سایت محفوظ است.'
     },
     en: {
-      meta_title: 'Dr. Amir Zargar, D.D.S. | Dentist & Implantology in West Tehran (Ferdows Blvd) & Dubai (DHA)',
-      meta_desc: 'Dr. Amir Zargar, D.D.S. | Dentist & implants in Ferdows Blvd Tehran & Dubai (DHA licensed), restorative, prosthetics & implant care since 2006.',
+      meta_title: 'Dr. Amir Zargar, D.D.S. | General Dentist, Implants & Prosthodontics in West Tehran & Dubai (DHA)',
+      meta_desc: 'Dr. Amir Zargar, D.D.S. | General Dentist practicing restorative dentistry, prosthodontics & implants in Ferdows Blvd Tehran & Dubai (DHA licensed with Implant Privilege) since 2006.',
       meta_keywords: 'Dr. Amir Zargar DDS, General Dentist Dubai DHA, Dental Implants West Tehran, Ferdows Blvd Dentist, Sinus Lift, GBR, Prosthodontics, Restorative Dentistry',
+      logo_alt: 'Dr. Amir Zargar Dental Clinic Logo (D.D.S.) — Restorative, Prosthodontics & Implants in West Tehran',
+      nav_aria: 'Main navigation',
+      lang_toggle_aria: 'Switch language to Persian',
+      cred4_aria: 'Verify Medical Council Registration No. 113958 on IRIMC Portal',
       nav_home: 'Home',
       nav_about: 'About',
       nav_services: 'Services',
       nav_contact: 'Contact',
       hero_title: 'Dr. Amir Zargar',
       hero_degree: 'General Dentist <span dir="ltr">(D.D.S.)</span>',
-      hero_img_alt: 'Portrait of Dr. Amir Zargar, D.D.S., General Dentist & Implant Practitioner in Ferdows Blvd Tehran and Dubai (DHA)',
+      hero_img_alt: 'Portrait of Dr. Amir Zargar, D.D.S., General Dentist practicing restorative, prosthodontics & implant care in West Tehran and Dubai (DHA)',
       hero_desc_desktop: 'Focused on Restorative Dentistry, Prosthodontics & Implants<br>Licensed by Dubai Health Authority (DHA)<br>with DHA Implant Privilege',
       hero_desc_mobile: 'Restorative, Prosthodontics & Implants<br>Dubai DHA Licensed & Implant Privilege',
       action_map: 'Location',
@@ -144,8 +154,10 @@ document.addEventListener('DOMContentLoaded', () => {
       feat3_sub: 'Clinical practice since 2006',
       book_btn: 'Book Appointment',
       hours_label: 'Clinic Hours',
-      hours_morning: 'Even days mornings: 10:00 – 13:00',
-      hours_evening: 'Sat–Wed evenings: 16:00 – 20:00',
+      hours_morning: 'Sat, Mon, Wed mornings: <span class="nowrap-num">10:00 – 13:00</span>',
+      hours_evening: 'Sat–Wed evenings: <span class="nowrap-num">16:00 – 20:00</span>',
+      opt_morning: 'Sat, Mon, Wed mornings: 10:00 – 13:00',
+      opt_evening: 'Sat–Wed evenings: 16:00 – 20:00',
       addr_heading: 'Address',
       addr_city: 'Tehran, East Ferdows Blvd',
       addr_street: 'Opposite Mokhaberat Club, No. 153',
@@ -176,16 +188,17 @@ document.addEventListener('DOMContentLoaded', () => {
       c1_role: 'General Dentist — Iranian Hospital L.L.C',
       c1_desc: 'Delivered comprehensive general dentistry, oral health assessments, preventive guidance, and post-treatment pain management for diverse patients.',
       c2_date: 'Sep 2013 – Aug 2023',
+      c2_loc: 'Tehran, Iran',
       c2_role: 'General Dentist — Private Dental Office',
       c2_desc: 'Managed ~20 daily patients (~70% requiring advanced/complex restorative care), implants, open sinus lift, GBR, overdentures, and fixed/removable prosthetics.',
       c3_date: 'Sep 2008 – Sep 2013',
       c3_loc: 'Tehran, Iran',
       c3_role: 'Manager & Dentist — Partian Polyclinic',
-      c3_desc: 'Supervised daily clinic operations, dentist treatment quality, patient flow (100+ patients noted), oral surgery, and general dental care.',
+      c3_desc: 'Supervised daily clinic operations, dentist treatment quality, patient flow (100+ patients), oral surgery, and general dental care.',
       c4_date: 'Jul 2006 – Sep 2008',
       c4_loc: 'Semnan, Iran',
       c4_role: 'General Dentist — Semnan Hospital',
-      c4_desc: 'Evaluated and treated 1,000–2,000+ patients across root canal therapy (RCT), prosthodontics, scaling/cleaning, sealants, and fluoride therapy.',
+      c4_desc: 'Evaluated and treated over 2,000 patients across root canal therapy (RCT), prosthodontics, scaling/cleaning, sealants, and fluoride therapy.',
       srv_heading: 'Services',
       srv_sub: 'Click any service card to read full clinical & diagnostic details',
       srv_read_more: 'Read Full Guide',
@@ -215,7 +228,7 @@ document.addEventListener('DOMContentLoaded', () => {
       c_addr_label: 'Tehran Clinic Address:',
       c_addr_val: 'Tehran, East Ferdows Blvd, Opp. Mokhaberat Club, No. 153, 1st Floor, Unit 3',
       c_hours_label: 'Clinic Hours:',
-      c_hours_val: 'Even days mornings: 10:00–13:00 | Sat–Wed evenings: 16:00–20:00',
+      c_hours_val: 'Sat, Mon, Wed mornings: <span class="nowrap-num">10:00–13:00</span> | Sat–Wed evenings: <span class="nowrap-num">16:00–20:00</span>',
       map_google: 'Google Maps',
       map_neshan: 'Neshan Map',
       map_balad: 'Balad Map',
@@ -314,7 +327,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 name: 'Where is Dr. Amir Zargar’s dental clinic located and what are the hours?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'Dr. Amir Zargar’s clinic is located at East Ferdows Blvd, Opp. Mokhaberat Club, No. 153, 1st Floor, Unit 3, West Tehran. Hours are 10:00–13:00 on even days mornings and 16:00–20:00 Saturday–Wednesday evenings.'
+                  text: 'Dr. Amir Zargar’s clinic is located at East Ferdows Blvd, Opp. Mokhaberat Club, No. 153, 1st Floor, Unit 3, West Tehran. Hours are 10:00–13:00 on Saturday, Monday, and Wednesday mornings and 16:00–20:00 Saturday–Wednesday evenings.'
                 }
               },
               {
@@ -322,7 +335,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 name: 'What are Dr. Amir Zargar’s specialties and credentials?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'Dr. Amir Zargar is a General Dentist (D.D.S.) with clinical practice since 2006, licensed by the Dubai Health Authority (DHA) with DHA Implant Privilege, specializing in dental implants, sinus lift, GBR, prosthodontics, and restorative dentistry.'
+                  text: 'Dr. Amir Zargar is a General Dentist (D.D.S.) with clinical practice since 2006, licensed by the Dubai Health Authority (DHA) with DHA Implant Privilege, practicing dental implants, sinus lift, GBR, prosthodontics, and restorative dentistry.'
                 }
               }
             ];
@@ -403,6 +416,18 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
 
+    document.querySelectorAll('[data-i18n-aria]').forEach((el) => {
+      const key = el.getAttribute('data-i18n-aria');
+      if (dict[key] !== undefined) {
+        el.setAttribute('aria-label', dict[key]);
+      }
+    });
+
+    const metaContentLang = document.getElementById('metaContentLang');
+    const ogLocaleEl = document.getElementById('ogLocale');
+    if (metaContentLang) metaContentLang.setAttribute('content', currentLang);
+    if (ogLocaleEl) ogLocaleEl.setAttribute('content', currentLang === 'en' ? 'en_US' : 'fa_IR');
+
     if (serviceDetailModal && !serviceDetailModal.hidden) {
       showServiceArticle(activeServiceKey);
     }
@@ -434,6 +459,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  const mainStage = document.querySelector('.main-stage');
   const validViews = ['home', 'about', 'services', 'contact'];
 
   const switchView = (targetView, updateHash = true) => {
@@ -446,10 +472,14 @@ document.addEventListener('DOMContentLoaded', () => {
       link.classList.toggle('active', link.getAttribute('data-view') === safeView);
     });
 
+    if (mainStage) {
+      mainStage.scrollTop = 0;
+    }
+
     if (updateHash) {
       const nextHash = safeView === 'home' ? '' : `#${safeView}`;
       if (window.location.hash !== nextHash) {
-        window.history.replaceState({}, '', `${window.location.pathname}${window.location.search}${nextHash}`);
+        window.history.pushState({ view: safeView }, '', `${window.location.pathname}${window.location.search}${nextHash}`);
       }
     }
   };
@@ -474,15 +504,22 @@ document.addEventListener('DOMContentLoaded', () => {
     switchView(initialHash, false);
   }
 
-  window.addEventListener('hashchange', () => {
+  const syncViewFromUrl = () => {
     const h = window.location.hash.replace('#', '');
     switchView(validViews.includes(h) ? h : 'home', false);
-  });
+  };
+
+  window.addEventListener('hashchange', syncViewFromUrl);
+  window.addEventListener('popstate', syncViewFromUrl);
 
   aboutTabBtns.forEach((btn) => {
     btn.addEventListener('click', () => {
       const targetTab = btn.getAttribute('data-about-tab');
-      aboutTabBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+      aboutTabBtns.forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
       aboutTabContents.forEach((content) => {
         content.classList.toggle('is-active', content.id === `about-tab-${targetTab}`);
       });
@@ -592,7 +629,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   };
 
-  if (openCallModalBtn) openCallModalBtn.addEventListener('click', () => { setTimeout(openCall, 120); });
+  if (openCallModalBtn) openCallModalBtn.addEventListener('click', openCall);
   if (closeCallModalBtn) closeCallModalBtn.addEventListener('click', closeCall);
   if (callModal) {
     callModal.addEventListener('click', (e) => {
@@ -623,8 +660,14 @@ document.addEventListener('DOMContentLoaded', () => {
       e.preventDefault();
       const name = document.getElementById('patientName').value.trim();
       const phone = document.getElementById('patientPhone').value.trim();
-      const service = document.getElementById('serviceType').value;
-      const time = document.getElementById('preferredTime').value;
+      const serviceEl = document.getElementById('serviceType');
+      const timeEl = document.getElementById('preferredTime');
+      const service = serviceEl && serviceEl.selectedIndex >= 0
+        ? serviceEl.options[serviceEl.selectedIndex].textContent.trim()
+        : '';
+      const time = timeEl && timeEl.selectedIndex >= 0
+        ? timeEl.options[timeEl.selectedIndex].textContent.trim()
+        : '';
 
       sendWhatsAppBooking(name, phone, service, time);
       closeBooking();
