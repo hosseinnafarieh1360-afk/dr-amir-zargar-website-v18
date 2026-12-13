@@ -7,6 +7,7 @@
 - Degree: Doctor of Dental Surgery (D.D.S.), Islamic Azad University of Tehran (2000–2006)
 - Implant Certification: Dental Implants Certificate, ACECR (2009)
 - UAE Licensing: Dubai Health Authority (DHA) License & Registered DHA Implant Privilege, Emirates ID
+- Medical Council (IRIMC): [Verify Registration No. 113958](https://membersearch.irimc.org/member/profile?id=c089ac70-83c6-4a77-84f7-b135258c8a70)
 - Languages: Persian (Native), English (Fluent)
 
 ## Primary Clinic Location & Hours (Tehran)
@@ -14,9 +15,9 @@
 - Clinic Phone: +98-21-44057569
 - WhatsApp & Mobile: +98-936-026-3648
 - Email: drazargar@gmail.com
-- Hours: Even days mornings 10:00–13:00 | Sat–Wed evenings 16:00–20:00
+- Hours: Sat, Mon, Wed mornings 10:00–13:00 | Sat–Wed evenings 16:00–20:00
 
-## Clinical Specialties & Services
+## Clinical Focus & Services
 1. Dental Implants & Open Sinus Lift Surgery in West Tehran (ایمپلنت دندان و جراحی سینوس لیفت در غرب تهران) + Guided Bone Regeneration (GBR)
 2. Oral & Dental Surgery (جراحی‌های دهان و دندان)
 3. Restorative & Esthetic Dentistry on Ferdows Blvd (درمان‌های ترمیمی و زیبایی دندان در بلوار فردوس)
@@ -26,10 +27,17 @@
 7. Oral Disease Diagnosis (تشخیص بیماری‌های دهان)
 8. Pediatric Dentistry (دندانپزشکی کودکان)
 
-## Navigation & Maps
-- Website: https://dramirzargar.ir/
-- Sitemap: https://dramirzargar.ir/sitemap.xml
-- Instagram: https://www.instagram.com/dr_amirzargar/
-- Google Maps: https://maps.app.goo.gl/7EPK8Z6TeNmxybE58
-- Neshan: https://nshn.ir/48_bvkN62x-wJD
-- Balad: https://balad.ir/p/1vQKZpx4gjIiqB
+## Website & Navigation
+- [Homepage (Persian)](https://dramirzargar.ir/): Main clinic overview, quick contact actions, hours, and Tehran address
+- [Homepage (English)](https://dramirzargar.ir/?lang=en): English bilingual version of the clinic website
+- [About & Credentials](https://dramirzargar.ir/#about): Education, DHA license, and clinical career history
+- [Dental Services](https://dramirzargar.ir/#services): Full list of dental treatments and patient guides
+- [Contact & Appointments](https://dramirzargar.ir/#contact): Clinic phone, WhatsApp booking, and map directions
+- [XML Sitemap](https://dramirzargar.ir/sitemap.xml): Search engine sitemap
+
+## Social & Maps
+- [Instagram (@dr_amirzargar)](https://www.instagram.com/dr_amirzargar/): Official clinic Instagram profile
+- [WhatsApp Appointment](https://wa.me/989360263648): Direct WhatsApp messaging for appointments
+- [Google Maps](https://maps.app.goo.gl/7EPK8Z6TeNmxybE58): Clinic directions on Google Maps
+- [Neshan Map](https://nshn.ir/48_bvkN62x-wJD): Clinic directions on Neshan
+- [Balad Map](https://balad.ir/p/1vQKZpx4gjIiqB): Clinic directions on Balad
